@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="AS monogram"><title>AS - Sary Football Coach</title><defs><linearGradient id="sil" x1="0" y1="0" x2="0.35" y2="1">
+    <stop offset="0" stop-color="#F7F7F7"/><stop offset="0.55" stop-color="#DEDEDE"/><stop offset="1" stop-color="#A3A3A3"/>
+  </linearGradient></defs>
+  <path d="M 178.25 83.37 A 80 80 0 1 1 104.19 20.11" fill="none" stroke="#16A34A" stroke-width="9"/>
+  <path d="M 124.72 23.92 A 80 80 0 0 1 140.00 30.72" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <path d="M 149.25 36.96 A 80 80 0 0 1 161.28 48.58" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <path d="M 167.84 57.61 A 80 80 0 0 1 175.18 72.64" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <g fill="none" stroke="url(#sil)" stroke-width="15" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M 44 142 L 68 58 L 92 142"/>
+    <path d="M 156 58 L 108 58 L 108 100 L 156 100 L 156 142 L 108 142"/>
+  </g>
+  <g fill="none" stroke="#16A34A" stroke-linecap="round">
+    <path d="M 56 134 Q 76 144 94 118" stroke-width="3.2" stroke-dasharray="1 8"/>
+    <path d="M 88 114 L 97 116 L 94 125" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M 64 110 L 72 102" stroke-width="2.8"/><path d="M 72 110 L 64 102" stroke-width="2.8"/>
+    <path d="M 76 98 L 84 90" stroke-width="2.8"/><path d="M 84 98 L 76 90" stroke-width="2.8"/>
+    <circle cx="52" cy="138" r="4" stroke-width="2.8"/><circle cx="101" cy="131" r="4" stroke-width="2.8"/>
+  </g></svg>

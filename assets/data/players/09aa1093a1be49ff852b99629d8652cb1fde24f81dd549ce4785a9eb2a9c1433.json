@@ -1,0 +1,190 @@
+{
+  "code": "SC-1001",
+  "name": {
+    "ar": "ياسين ع.",
+    "en": "Yassin A."
+  },
+  "level": {
+    "ar": "تطوير · U13",
+    "en": "Development · U13"
+  },
+  "position": {
+    "ar": "وسط ملعب",
+    "en": "Central midfielder"
+  },
+  "since": "2025-09",
+  "nextDate": "2027-01-09",
+  "evals": [
+    {
+      "id": "2026-11",
+      "date": "2026-11-14",
+      "label": {
+        "ar": "نوفمبر ٢٠٢٦",
+        "en": "November 2026"
+      },
+      "scores": {
+        "t1": 2,
+        "t2": 3,
+        "t3": 2,
+        "t4": 3,
+        "t5": 1,
+        "p1": 3,
+        "p2": 3,
+        "p3": 2,
+        "p4": 2,
+        "p5": 3,
+        "k1": 2,
+        "k2": 2,
+        "k3": 3,
+        "k4": 2,
+        "k5": 3,
+        "s1": 4,
+        "s2": 3,
+        "s3": 2,
+        "s4": 4,
+        "s5": 3
+      },
+      "note": {
+        "ar": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "2026-12",
+      "date": "2026-12-12",
+      "label": {
+        "ar": "ديسمبر ٢٠٢٦",
+        "en": "December 2026"
+      },
+      "scores": {
+        "t1": 3,
+        "t2": 3,
+        "t3": 3,
+        "t4": 3,
+        "t5": 2,
+        "p1": 3,
+        "p2": 4,
+        "p3": 3,
+        "p4": 2,
+        "p5": 3,
+        "k1": 3,
+        "k2": 3,
+        "k3": 3,
+        "k4": 2,
+        "k5": 3,
+        "s1": 4,
+        "s2": 4,
+        "s3": 3,
+        "s4": 4,
+        "s5": 4
+      },
+      "note": {
+        "ar": "أكبر تحسّن في اللمسة الأولى والمسح البصري — بقى بيلف قبل ما يستلم. القدم الضعيفة لسه أقل معيار، وهي أولوية البلوك الجاي: ٣ تمارين أسبوعيًا بالقدم اليسرى + تسديد من ١٢ متر بعد مجهود. القوة (القرفصاء) واقفة من شهرين، فهنرفع الحمل شوية في الجيم.",
+        "en": "The biggest jump is first touch and scanning: he now checks his shoulder before receiving. The weak foot is still the lowest criterion and it is the next block's priority: three left-foot drills a week plus finishing from 12 m after effort. Strength (squat) has not moved in two months, so the gym load goes up slightly."
+      }
+    }
+  ],
+  "plan": [
+    {
+      "pri": 1,
+      "target": {
+        "ar": "القدم اليسرى",
+        "en": "Weak foot"
+      },
+      "action": {
+        "ar": "٣ تمارين أسبوعيًا + ٢٠ تمريرة يسرى قبل كل جلسة",
+        "en": "Three drills a week plus 20 left-foot passes before every session"
+      },
+      "from": "2",
+      "to": "3"
+    },
+    {
+      "pri": 2,
+      "target": {
+        "ar": "القوة",
+        "en": "Strength"
+      },
+      "action": {
+        "ar": "زيادة حمل القرفصاء ١٠٪ وقفزة عمودية مرتين أسبوعيًا",
+        "en": "Squat load up 10% and vertical jumps twice a week"
+      },
+      "from": "2",
+      "to": "3"
+    },
+    {
+      "pri": 3,
+      "target": {
+        "ar": "التحول للدفاع",
+        "en": "Defensive transition"
+      },
+      "action": {
+        "ar": "تمرين رجوع ٥ ثواني بعد فقدان الكورة",
+        "en": "Five-second recovery drill after losing the ball"
+      },
+      "from": "2",
+      "to": "3"
+    }
+  ],
+  "sessions": [
+    {
+      "day": {
+        "ar": "السبت",
+        "en": "Sat"
+      },
+      "time": "5:00 م",
+      "mode": {
+        "ar": "ملعب",
+        "en": "Pitch"
+      },
+      "focus": {
+        "ar": "القدم اليسرى + إنهاء",
+        "en": "Weak foot and finishing"
+      }
+    },
+    {
+      "day": {
+        "ar": "الأحد",
+        "en": "Sun"
+      },
+      "time": "6:30 م",
+      "mode": {
+        "ar": "جيم",
+        "en": "Gym"
+      },
+      "focus": {
+        "ar": "قوة وسرعة",
+        "en": "Strength and speed"
+      }
+    },
+    {
+      "day": {
+        "ar": "الثلاثاء",
+        "en": "Tue"
+      },
+      "time": "5:00 م",
+      "mode": {
+        "ar": "ملعب",
+        "en": "Pitch"
+      },
+      "focus": {
+        "ar": "مسح بصري وقرارات",
+        "en": "Scanning and decisions"
+      }
+    },
+    {
+      "day": {
+        "ar": "الخميس",
+        "en": "Thu"
+      },
+      "time": "8:00 م",
+      "mode": {
+        "ar": "أونلاين",
+        "en": "Online"
+      },
+      "focus": {
+        "ar": "مراجعة فيديو",
+        "en": "Video review"
+      }
+    }
+  ]
+}
